@@ -1,0 +1,8 @@
+{
+  "id": "084fd6199dfc03fa3cc9aeb9abc4545101d2e538f329dec242946e98a24aec3a",
+  "url": "https://support.wix.com/en/article/request-removing-information-from-the-thank-you-page",
+  "contents": "Request: Removing Information from the Thank You Page\nImportant:This feature request is relevant for Wix Stores, Wix Bookings, and Wix Restaurants Orders (New).Currently, the Thank You Page always displays such information as the delivery charge and the price breakdown. The only display details you can remove are the order number, product image, or the \"Continue Browsing\" link.We are always working to update and improve our products, and your feedback is greatly appreciated.",
+  "title": "Request: Removing Information from the Thank You Page",
+  "html_content": "<div data-component-type=\"informative\"><div class=\"info-container\" info-color=\"orange\"><div class=\"info-title\">Important:</div><div class=\"info-content\"><div>This feature request is relevant for Wix Stores, Wix Bookings, and Wix Restaurants Orders (New).</div></div></div></div><div data-component-type=\"text\"><div>Currently, the Thank You Page always displays such information as the delivery charge and the price breakdown. The only display details you can remove are the order number, product image, or the &quot;Continue Browsing&quot; link.</div></div><div data-component-type=\"text\"><div>We are always working to update and improve our products, and your feedback is greatly appreciated.</div></div>",
+  "article_type": "feature_request"
+}

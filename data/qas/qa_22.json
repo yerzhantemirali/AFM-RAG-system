@@ -1,0 +1,7 @@
+{
+  "question": "I'm trying to copy a gallery page with pictures from one Wix site to another using the Wix Editor. The paste option appears, but the images do not transfer, and I do not get an option to upload the images.",
+  "answer": "You cannot copy the following elements: Third-party apps, Headers and footers, Wix business solution apps (e.g. Wix Stores, Wix Bookings, Wix Restaurants etc), Datasets and collections, Code on elements and pages, Wix Pro Gallery.",
+  "article_ids": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09"
+  ]
+}

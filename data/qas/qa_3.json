@@ -1,0 +1,7 @@
+{
+  "question": "I want to change the header background to black when scrolling in Wix Editor.",
+  "answer": "To change the header background to black when scrolling in Wix Editor, you can follow these steps:\n\n1. Open your site in the Wix Editor.\n2. Select the header by clicking on it.\n3. Click the 'Open Inspector' icon at the top right of the editor.\n4. Under 'Design', enable the 'Color while scrolling' toggle.\n5. Click the color box to choose black as the background color.",
+  "article_ids": [
+    "26300cd857c9f66141d42e808c89f5d48534efcfb0c3392eae63a5245df92e8e"
+  ]
+}

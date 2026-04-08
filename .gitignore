@@ -1,0 +1,8 @@
+**/__pycache__/
+afm_rag
+.env
+.DS_Store
+
+data/dataset.py
+data/qa.py
+data/dataset.ipynb

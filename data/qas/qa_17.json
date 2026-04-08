@@ -1,0 +1,7 @@
+{
+  "question": "How can I delete items from a CMS collection?",
+  "answer": "To delete an item from your CMS collection:\n\n1. Go to CMS in your site's dashboard.\n2. Click the relevant collection.\n3. Select the checkbox next to the item you want to delete.\n   - Tip: To select multiple items at once, select the first item you want to delete, hold down the Shift key on your keyboard, and select the last item you want to delete.\n4. Click Delete.\n5. Click Delete to confirm.\n\nNote: Before deleting an item, make sure you don't have any dynamic pages or references in another collection connected to it, as once the item is deleted, these links or references will break.",
+  "article_ids": [
+    "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb"
+  ]
+}

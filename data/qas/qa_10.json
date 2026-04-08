@@ -1,0 +1,7 @@
+{
+  "question": "I want to make a duplicate version in the dashboard of my site for testing and trying new things.",
+  "answer": "[Go to your site's dashboard](https://www.wix.com/my-account/site-selector/?buttonText=Go%20to%20Dashboard&title=Select%20a%20Site&autoSelectOnSingleSite=true&actionUrl=https://www.wix.com/dashboard/{{metaSiteId}}/home/). Click Home on the left. \nClick the Site Actions icon .\nClick Duplicate Site. \nEnter a name for the duplicate site.\nClick Duplicate.",
+  "article_ids": [
+    "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2"
+  ]
+}

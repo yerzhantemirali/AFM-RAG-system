@@ -1,0 +1,8 @@
+{
+  "id": "163dadb4fc724277a46c056b4caabf3cfabaa5f4ffb2dd3feb1a98cc78ce0910",
+  "url": "https://support.wix.com/en/article/wix-blocks-request-staging-environment-for-apps",
+  "contents": "Wix Blocks Request: Staging Environment for Apps\nCurrently in Wix Blocks, it is not possible to view or make changes to your app in a staging environment. However, you can preview and test a widget in an app before publishing it.This feature would allow you to create and test apps in a staging environment before transferring them to a production environment.We are always working to update and improve our products and your feedback is greatly appreciated.",
+  "title": "Wix Blocks Request: Staging Environment for Apps",
+  "html_content": "<div data-component-type=\"text\"><div>Currently in Wix Blocks, it is not possible to view or make changes to your app in a staging environment. However, you can <a data-composite=\"true\" href=\"https://support.wix.com/en/article/wix-blocks-a-blocks-app-workflow#preview-and-test-your-widget\" target=\"\">preview and test a widget</a> in an app before publishing it.</div></div><div data-component-type=\"text\"><div>This feature would allow you to create and test apps in a staging environment before transferring them to a production environment.</div></div><div data-component-type=\"text\"><div>We are always working to update and improve our products and your feedback is greatly appreciated.</div></div>",
+  "article_type": "feature_request"
+}

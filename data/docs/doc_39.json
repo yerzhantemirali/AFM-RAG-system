@@ -1,0 +1,8 @@
+{
+  "id": "c0fd553ef9ab9f6c340bf372ceb52d6c195e8ab45db029e7d4fe96ea90834835",
+  "url": "https://support.wix.com/en/article/site-members-request-allowing-members-to-sign-up-and-log-in-without-using-an-email-address",
+  "contents": "Site Members Request: Allowing Members to Sign Up and Log In Without Using an Email Address\nCurrently, when a visitor signs up or logs in as a member to your site, they enter an email address. It is not possible to let them sign up or log in using other identifying information such as a phone number or username.Tip:Your site visitors can sign up with social logins (e.g. Google or Facebook account) if they don't want to use an email address and password.We are always working to update and improve our products, and your feedback is hugely appreciated.",
+  "title": "Site Members Request: Allowing Members to Sign Up and Log In Without Using an Email Address",
+  "html_content": "<div data-component-type=\"text\"><div>Currently, when a visitor signs up or logs in as a member to your site, they enter an email address. It is not possible to let them sign up or log in using other identifying information such as a phone number or username.</div></div><div data-component-type=\"informative\"><div class=\"info-container\" info-color=\"green\"><div class=\"info-title\">Tip:</div><div class=\"info-content\"><div>Your site visitors can sign up with social logins (e.g. Google or Facebook account) if they don't want to use an email address and password.</div></div></div></div><div data-component-type=\"text\"><div>We are always working to update and improve our products, and your feedback is hugely appreciated.</div></div>",
+  "article_type": "feature_request"
+}

@@ -1,0 +1,7 @@
+{
+  "question": "The picture on my mobile site is dark. Its a standalone image that was carried over from my desktop site. I need guidance on adjusting the image settings for my mobile site.",
+  "answer": "To adjust the settings of a standalone image that was carried over from your desktop site to your mobile site, you can follow these steps:\n  1. Click the Settings icon .\n  2. Customize the following:\n  - Image Behaviors: Decide how your visitors interact with images.\n  - When an image is tapped: \n  - Nothing happens: The image is not clickable, nothing happens when it's clicked.\n  - A link opens: The image acts as a button and can be linked to a page, anchor on your site, an external URL, and more. \n  - It opens in a popup: The image opens in a pop-up window.\n  - Image Resizing: Decide what happens when your images are resized.\n  - Keep Proportions: The image and shape stay at the original proportions when resized.\n  - Auto-fill: The image automatically adjusts to fill the space on your visitor's device.\n  \n  You can also add and customize mobile-only images to replace the picture with a lighter one. Follow these steps to do it: \n  \n  1. Click Add to Mobile on the left of the mobile Editor.\n  2. Click Image.\n  3. Select the image type you want to add.\n  4. Click the image you want to upload and click Add to Page.",
+  "article_ids": [
+    "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "question": "Im having trouble adding content to a repeater in the Wix Editor. I need assistance with this issue.",
+  "answer": "To add content to a repeater in the Wix Editor:\n\n1. Go to your editor.\n2. Click **Add Elements** on the left side of the editor.\n3. Drag the element you want directly onto the repeater.\n4. Click the element and customize it individually for each item.\n\nWhen you add an element to a repeater item, it is automatically added to every item to keep the design consistent. You can customize the individual elements inside an item such as the text and images, but the design always stays the same. For example, you can change the text on a button to be different for each item, but if you move the button to a different location inside the item, it moves the button in all the items to the same location.\n\nNote: Some elements cannot be attached to repeater items. [Learn More](https://support.wix.com/en/article/wix-editor-elements-that-cant-be-added-to-repeaters)",
+  "article_ids": [
+    "c1e76a9137405f2f62ea51a52f42bbf9fea7cb9b16938168117fd534a5ebb314",
+    "dd1291f6b0918036ef572c2420931b0f24a2936fcdad9b187567cac915b00b33"
+  ]
+}

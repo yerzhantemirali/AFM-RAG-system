@@ -1,0 +1,8 @@
+{
+  "id": "3ea15526e59ec6b567ee702c6d2bb70185387d208ffbeeb345f011f41f0fc29f",
+  "url": "https://support.wix.com/en/article/adi-request-using-adi-in-microsoft-edge",
+  "contents": "ADI Request: Using ADI in Microsoft Edge\nImportant:This article refers to Wix ADI. Click here if you are looking for information regarding the Editor. Currently, several browsers can support ADI, with the exception of Microsoft Edge and IE11. Click here to see the list of support browsers.We are always working to update and improve our products, and your feedback is greatly appreciated.",
+  "title": "ADI Request: Using ADI in Microsoft Edge",
+  "html_content": "<div data-component-type=\"informative\"><div class=\"info-container\" info-color=\"orange\"><div class=\"info-title\">Important:</div><div class=\"info-content\"><div>This article refers to Wix ADI. Click <a href=\"https://www.wix.com/support/html5/the-wix-editor\">here</a> if you are looking for information regarding the Editor. </div></div></div></div><div data-component-type=\"text\"><div>Currently, several browsers can support ADI, with the exception of Microsoft Edge and IE11. Click <a href=\"https://support.wix.com/en/article/supported-browsers\">here</a> to see the list of support browsers.</div></div><div data-component-type=\"text\"><div>We are always working to update and improve our products, and your feedback is greatly appreciated.</div></div>",
+  "article_type": "feature_request"
+}

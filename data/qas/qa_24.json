@@ -1,0 +1,7 @@
+{
+  "question": "Can I get information about the 2-step methods verification on Wix?",
+  "answer": "You can verify your account using 2-step verification with the Wix app, by SMS, with [an authenticator app](https://support.wix.com/en/article/using-an-authenticator-app-for-2-step-verification-for-your-wix-account), or by email. \n  You can enable more than one verification option at the same time. If you choose to enable multiple options, the default prompt order is always: Wix app first, then an authenticator app, followed by SMS, and then email.\n  \n  To enable 2-step verification:\n  1. Go to Account Settings (https://manage.wix.com/account/account-settings) in your Wix account.\n  2. Scroll down to 2-Step verification.\n  3. Click Enable next to your preferred method of verification\n\nHowever, it is not currently possible to use backup codes for 2-step verification. For more information on setting up these methods, you can visit the Wix support page: [Using 2-Step Verification for Your Wix Account](https://support.wix.com/en/article/using-2-step-verification-for-your-wix-account).",
+  "article_ids": [
+    "50d02c7ce566adb08742f7cc810bfceab55f9a7c43fcd7fe73f932c2cd8c88b1"
+  ]
+}

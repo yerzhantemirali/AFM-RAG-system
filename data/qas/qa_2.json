@@ -1,0 +1,7 @@
+{
+  "question": "I want to change the preview picture that shows when using my URL.",
+  "answer": "To change the preview picture that shows when using your URL, follow these steps:\n\n1. Open [your site's settings](https://www.wix.com/my-account/site-selector/?buttonText=Edit%20Site%20Info&title=Select%20a%20Site&autoSelectOnSingleSite=true&actionUrl=https://www.wix.com/dashboard/{{metaSiteId}}/settings/).\n2. Click **Website settings**.\n3. Scroll down to General social image and click **Upload Image**.\n4. Select an image or click **\\+ Upload Media** to upload a new one.\n5. Click **Choose File** to add it.\n6. Click **Save** at the top of the dashboard.\n7. [Publish your site](https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site#publishing-your-site).\n\nIf you want to change the og:image for an individual page:\n\n1. Click **Pages & Menu** on the left Editor menu.\n2. Click the relevant page.\n3. Click More Actions.\n4. Select **Social share**.\n5. Click **Upload Image**.\n6. Select an image or click **\\+ Upload Media** to upload a new one.\n7. Click **Add to Page**.\n8. [Publish your site](https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site#publishing-your-site).",
+  "article_ids": [
+    "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456"
+  ]
+}

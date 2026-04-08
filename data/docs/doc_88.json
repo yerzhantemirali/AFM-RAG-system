@@ -1,0 +1,8 @@
+{
+  "id": "b58b064665c7fb43bc10d5d60013471ea666b03c2050c17c8d84b6ffb094f5c6",
+  "url": "https://support.wix.com/en/article/wix-headless-request-rendering-rich-content-in-your-headless-projects",
+  "contents": "Wix Headless Request: Rendering Rich Content in Your Headless Projects\nWe're excited to announce that you can now render Rich Content objects returned by the Wix SDK in your Headless projects. Learn how",
+  "title": "Wix Headless Request: Rendering Rich Content in Your Headless Projects",
+  "html_content": "<div data-component-type=\"text\"><div>We're excited to announce that you can now render Rich Content objects returned by the Wix SDK in your Headless projects. <a data-composite=\"true\" href=\"https://dev.wix.com/docs/go-headless/tutorials-templates/other-tutorials/working-with-rich-content\" target=\"_blank\">Learn how</a></div></div>",
+  "article_type": "feature_request"
+}

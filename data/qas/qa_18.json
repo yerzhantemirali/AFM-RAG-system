@@ -1,0 +1,8 @@
+{
+  "question": "Hoe can I restore the selection of projects for my Wix collection?",
+  "answer": "Go to [CMS] (https://www.wix.com/my-account/site-selector/?buttonText=Open%20Content%20Manager&title=Select%20a%20Site&autoSelectOnSingleSite=true&actionUrl=https://www.wix.com/dashboard/%7B%7BmetaSiteId%7D%7D/database/) in your site's dashboard.\n  Click More Actions at the top. \n  Click Backups.\n  Click Restore next to the backup you want to restore. \n  Click the checkbox next to each collection you want to restore. \n  Click Restore [#] Collections. \n  Click Yes, I am sure to confirm you want to permanently override changes made after the backup creation date. \n  Click Restore.",
+  "article_ids": [
+    "13ae20110f373b7614a4594a0b47cd190eaecba13c74138551ee24f682b43f08",
+    "0d6bacf2646098a55162336b12fc8eeb56c6618febc7ad94a9c7d5d9bb71ba3f"
+  ]
+}

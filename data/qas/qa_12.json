@@ -1,0 +1,7 @@
+{
+  "question": "I need to track the status of chargeback #1124381935-1.",
+  "answer": "To track the status of a given chargeback, you need to access your Wix Payments dashboard. Once there, you can monitor the status of your chargeback by looking for the relevant payment. The possible statuses include 'Action needed', 'Expires in X days', 'Expired', 'Final', 'Accepted', 'Disputed', 'Lost', and 'Won'. ",
+  "article_ids": [
+    "a4bf9c1cccd5e7ae04d0fc890eaff145b933ab55a52c6cead06a9cd4caa8b6da"
+  ]
+}

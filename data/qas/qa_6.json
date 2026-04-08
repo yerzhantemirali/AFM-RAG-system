@@ -1,0 +1,7 @@
+{
+  "question": "I need to temporarily remove the quick action button from the mobile view as I have not set it up yet.",
+  "answer": "When you remove a Quick Action Bar, it removes the details you entered for each action. If you re-add the Quick Action Bar, you need to manually enter the relevant information again.\n  \n  To remove The Quick Action Bar you’ll need to right-click it while inside the mobile Editor then select Delete. This will remove it from the mobile site.",
+  "article_ids": [
+    "bce5e3d829fe6eebd5fb2585b008cac096b48072d7cc5971ff31e72941fef5ae"
+  ]
+}

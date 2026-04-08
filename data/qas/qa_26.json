@@ -1,0 +1,7 @@
+{
+  "question": "I want to know how to set up a table and connect it to my collection in Wix Studio.",
+  "answer": "To connect the table to your CMS collection in Wix Studio, please follow these steps:\n\n1. Go to your [editor] (https://manage.wix.com/account/site-selector/?actionUrl=https%3A%2F%2Fwww.wix.com%2Feditor%2F%7BmetaSiteId%7D%3FeditorSessionId%3D%7Besi%7D%26).\n2. Click 'Add Elements' on the left side of the editor.\n3. Click 'Layout Tools'.\n4. Click 'Tables'.\n5. Drag the design you like onto your page.\n6. Connect the table to a content collection:\n   - Click the 'Connect to CMS' icon.\n   - Choose the dataset you want to display in the table.\n7. Click 'Manage Table' and set up the table columns:\n   - Reorder: Click the 'Reorder' icon next to the relevant column and drag it up or down into place.\n   - Change column name: Hover over the relevant column, click the 'More Actions' icon, and select 'Edit label'. Enter the new name and click 'Done'.\n   - Delete column: Hover over the relevant column, click the 'More Actions' icon, and select 'Delete'.\n   - Manage Connections: Click 'Manage Connections' to change any of the CMS connections. Then click the relevant drop-downs under Connections in the Inspector panel to edit the connections and links. ",
+  "article_ids": [
+    "c847ec20daef72ad69151d50ab17df712f69a345d67ad325f3cb79c7af1dd013"
+  ]
+}
